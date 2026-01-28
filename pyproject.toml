@@ -1,0 +1,14 @@
+[project]
+name = "book-friend-api"
+version = "0.1.0"
+description = "Book Friend API – A FastAPI-powered backend for serving book data from PostgreSQL, providing endpoints for listing and retrieving detailed book information."
+requires-python = ">=3.12"
+dependencies = [
+    "black>=25.1.0",
+    "fastapi>=0.116.1",
+    "psycopg2-binary>=2.9.10",
+    "pydantic-settings>=2.10.1",
+    "slowapi>=0.1.9",
+    "sqlalchemy>=2.0.43",
+    "uvicorn>=0.35.0",
+]
